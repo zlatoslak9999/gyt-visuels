@@ -1499,10 +1499,15 @@
    "quand": "2026-12-01T12:30",
    "image": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-08-sombr-paris-72715-035ef846dbc3.jpg",
    "legende": "🎤 SOMBR — PARIS 🇫🇷\n📅 22 mai 2027\n📍 Accor Arena\n\nLa révélation new-yorkaise derrière « Back to Friends » et « Undressed » remplit désormais les grandes salles : rendez-vous à l'Accor Arena. Une ascension fulgurante à vivre en vrai.\n\nLes places partent vite : ne laisse pas filer cette date.\n\n🎟️ Billets disponibles\n💌 Réservation en DM\n\n#sombr #BackToFriends #Paris #AccorArena #ConcertParis",
-   "statut": "a_publier",
+   "statut": "publie",
    "story": true,
    "image_story": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-08-sombr-paris-72715-035ef846dbc3-story.jpg",
-   "story_seule": false
+   "story_seule": false,
+   "ig_media": "17886196623534287",
+   "permalink": "https://www.instagram.com/p/DgZ4JYBFmeU/",
+   "publie_le": "2026-12-01T12:30",
+   "erreur": "",
+   "story_ok": true
   },
   {
    "id": "pub-2026-11-09-avis-hakim-trustpilot",
