@@ -1708,39 +1708,6 @@
    "erreur": ""
   },
   {
-   "id": "pub-2026-11-09-avis-jason-trustpilot",
-   "titre": "Avis client · Jason E.",
-   "quand": "2027-01-07T10:00",
-   "image": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-jason-trustpilot-d38f006b0c23.jpg",
-   "legende": "⭐⭐⭐⭐⭐ Merci Jason E. pour ce retour sur Trustpilot 🙏\n\nVos avis aident d'autres fans à oser nous écrire pour leur prochain concert.\n\nVous cherchez des billets ? Écrivez-nous en DM 💌\n\n#AvisClient #Trustpilot #Billetterie #Concert #ConciergerieBilletterie",
-   "statut": "a_publier",
-   "story": true,
-   "image_story": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-jason-trustpilot-d38f006b0c23-story.jpg",
-   "story_seule": true
-  },
-  {
-   "id": "pub-2026-11-09-avis-wid-google",
-   "titre": "Avis client · Wid B.",
-   "quand": "2026-12-22T12:30",
-   "image": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-wid-google-69d23acf8637.jpg",
-   "legende": "⭐⭐⭐⭐⭐ Wid B. a trouvé ses places avec nous, et le dit sur Google. Merci pour ce retour 🙏\n\nVous cherchez des billets ? Écrivez-nous en DM 💌\n\n#AvisClient #AvisGoogle #Billetterie #Concert #ConciergerieBilletterie",
-   "statut": "a_publier",
-   "story": true,
-   "image_story": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-wid-google-69d23acf8637-story.jpg",
-   "story_seule": true
-  },
-  {
-   "id": "pub-2026-11-09-avis-toufik-google",
-   "titre": "Avis client · Toufik C.",
-   "quand": "2026-12-30T19:00",
-   "image": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-toufik-google-b8c7ec69785a.jpg",
-   "legende": "⭐⭐⭐⭐⭐ Toufik C. nous refait confiance, et nous laisse cette fois un avis sur Google. Merci, ça compte beaucoup 🙏\n\nVous cherchez des billets ? Écrivez-nous en DM 💌\n\n#AvisClient #AvisGoogle #Billetterie #Concert #ConciergerieBilletterie",
-   "statut": "a_publier",
-   "story": false,
-   "image_story": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-toufik-google-b8c7ec69785a-story.jpg",
-   "story_seule": true
-  },
-  {
    "id": "pub-2026-11-09-carrousel-tips-chances",
    "titre": "Carrousel · Avant la vente : / ta check-list en 6 points",
    "quand": "2026-12-16T12:30",
