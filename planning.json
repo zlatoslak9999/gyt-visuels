@@ -1769,6 +1769,17 @@
    "story_seule": true
   },
   {
+   "id": "pub-2026-11-09-avis-pierre-google",
+   "titre": "Avis client · Pierre B.",
+   "quand": "2027-01-15T18:30",
+   "image": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-pierre-google-b492b395f52a.jpg",
+   "legende": "⭐⭐⭐⭐⭐ Pierre B. nous a confié ses places, et il le raconte sur Google. Merci pour cette confiance 🙏\n\nVous cherchez des billets ? Écrivez-nous en DM 💌\n\n#AvisClient #AvisGoogle #Billetterie #Concert #ConciergerieBilletterie",
+   "statut": "a_publier",
+   "story": false,
+   "image_story": "https://raw.githubusercontent.com/zlatoslak9999/gyt-visuels/main/visuels/2026-11-09-avis-pierre-google-b492b395f52a-story.jpg",
+   "story_seule": true
+  },
+  {
    "id": "pub-2026-11-09-avis-toufik-google",
    "titre": "Avis client · Toufik C.",
    "quand": "2026-12-30T19:00",
